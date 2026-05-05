@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValheimPositionMod", "ValheimPositionMod.csproj", "{EBF7E928-3A93-5913-4C49-F5F062C601DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBF7E928-3A93-5913-4C49-F5F062C601DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBF7E928-3A93-5913-4C49-F5F062C601DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBF7E928-3A93-5913-4C49-F5F062C601DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBF7E928-3A93-5913-4C49-F5F062C601DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E27C5BC5-EF8C-48E3-9096-1785DBF52C42}
+	EndGlobalSection
+EndGlobal
