@@ -1,0 +1,19 @@
+bin/
+obj/
+
+#visual Studio etc
+.vs/
+/idea/
+
+# user specific
+*.user
+*.suo
+
+#build outputs
+*.dll
+*.pdb
+
+#OS
+.DS_Store
+Thumbs.db
+
